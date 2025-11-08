@@ -1,0 +1,317 @@
+* {
+  margin: 0; /* bỏ khoảng cách mặc dịnh của trang */
+  padding: 0; /* Bỏ khoảng cách viền mặc định của trang cho nó bằng 0 */
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Màu nền tổng thể trang */
+body { /* thẻ body là thẻ toàn bộ trang web */
+  background: #cdd8b3;/* màu nền của trang là xanh nhạt*/
+  color: #222; /* màu chữ mặc định của trang là màu đen đậm */
+}
+
+/* ========== PHẦN HEADER ========== */
+.header { /* phần header bao gồm phần logo, ô tìm kiếm , icon ,yêu thích .....*/
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #428356;
+  padding: 12px 60px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* logo */
+.logo h2 {
+  color: #d5a942; /* vàng như trong ảnh */
+  font-size: 22px;
+}
+
+.logo p {
+  font-size: 13px;
+  color: #ded054;
+}
+
+/* ô tìm kiếm */
+.seach {
+  display: flex;
+  align-items: center;
+}
+
+.seach input {
+  width: 400px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px 0 0 20px;
+  outline: none;
+}
+
+.seach button {
+  background: #f6a700;
+  border: none;
+  color: white;
+  border-radius: 0 20px 20px 0;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* icon hotline, yêu thích, giỏ hàng */
+.icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #dfe4d3;
+}
+
+/* ========== MENU XANH ĐẬM ========== */
+.menu {
+  background: #024731;
+  display: flex;
+  align-items: center;
+  padding: 10px 60px;
+  gap: 25px;
+  color: white;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+#calog {
+  background: #013222;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+#danhmuc {
+  width: 250px; /* chiều rộng của danh mục */
+  background: #fff; /* nền trắng */
+  border: 1px solid #ddd; /* viền xám nhạt */
+  margin: 10px; /* khoảng cách chữ các phía 10px*/
+  overflow: hidden; /* ẩn phần thừa khi vượt ra khỏi khung */ 
+  max-height: 0; /* mặc định ẩn */
+  transition: max-height 0.4s ease; /* hiệu ứng chuyển động khi mở rộng */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* đổ bóng nhẹ */
+}
+#danhmuc.show {
+  max-height: 500px; /* khi click sẽ hiện */
+}
+
+#danhmuc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#danhmuc li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+#danhmuc li:hover {
+  background: #f3f8f5; /* hiệu ứng hover */
+}
+.nut {
+  background: #ff4b4b;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* ========== ĐƯỜNG DẪN TRANG ========== */
+
+.kienthuc a {
+  color: #555;
+  text-decoration: none;
+  margin-right: 5px;
+}
+
+/* ========== KHU VỰC NỘI DUNG CHÍNH ========== */
+/* === BỐ CỤC CHUNG CHO PHẦN TIN TỨC === */
+.tintuc {
+  display: flex;
+  justify-content: center;   /* căn giữa ngang */
+  align-items: center;       /* căn giữa dọc */
+  gap: 60px;                 /* khoảng cách giữa ảnh và chữ */
+  max-width: 1200px;         /* khung tổng không vượt quá 1200px */
+  margin: 40px auto;         /* căn giữa trên trang */
+  padding: 30px 40px;        /* khoảng trống trong khung */
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  min-height: 600px;         /* chiều cao tổng thể */
+}
+
+/* === KHUNG ẢNH SẢN PHẨM === */
+.sanpham {
+  display: flex;
+  align-items: center;  /* ảnh nhỏ và ảnh chính thẳng hàng giữa */
+  gap: 15px;
+}
+
+.anhnho {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.anhnho img {
+  width: 90px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.anhchinh img {
+  width: 450px;
+  height: 450px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  object-fit: cover;
+}
+
+/* === PHẦN MÔ TẢ SẢN PHẨM === */
+.mota {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.mota h1 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.mota p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.mota ul {
+  padding-left: 20px;
+  color: #444;
+}
+
+/* === GIÁ VÀ NÚT HÀNH ĐỘNG === */
+/* === KHUNG QUÀ TẶNG === */
+.qua {
+  border: 2px dashed red;        /* khung viền nét đứt màu đỏ */
+  border-radius: 10px;           /* bo góc nhẹ cho mềm mại */
+  padding: 12px 16px;            /* khoảng cách giữa viền và chữ */
+  margin-top: 15px;              /* cách phần trên một đoạn */
+  background: #fff5f5;           /* nền hồng nhạt nhẹ để nổi bật */
+  color: #b30000;                /* màu chữ đỏ đậm đồng bộ */
+  font-size: 15px;               /* kích thước chữ vừa phải */
+  line-height: 1.6;              /* giãn dòng cho dễ đọc */
+  list-style: none;              /* bỏ ký hiệu chấm ở đầu dòng */
+}
+
+/* === KHUNG SỐ LƯỢNG & NÚT MUA === */
+.actions {
+  display: flex;
+  flex-wrap: wrap;              /* Cho phép xuống hàng nếu chật */
+  align-items: center;          /* Căn giữa theo chiều dọc */
+  gap: 15px;                    /* Khoảng cách giữa các phần */
+  margin-top: 20px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;       /* Viền nhẹ bao quanh ô số lượng */
+  border-radius: 6px;
+  padding: 5px 10px;
+  background: #fff;
+}
+
+.quantity .text {
+  margin-right: 8px;
+  font-weight: 500;
+}
+
+.quantity .minus,
+.quantity .plus {
+  background: #f2f2f2;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 2px 8px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  transition: background 0.2s;
+}
+
+.quantity .minus:hover,
+.quantity .plus:hover {
+  background: #e6e6e6;
+}
+
+.quantity input {
+  width: 50px;
+  text-align: center;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin: 0 6px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buy-now,
+.add-cart {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.buy-now {
+  background-color: #e63946;
+  color: white;
+}
+
+.buy-now:hover {
+  background-color: #d62839;
+}
+
+.add-cart {
+  background-color: #f4a261;
+  color: white;
+}
+
+.add-cart:hover {
+  background-color: #e76f51;
+}
+/* ẨN MŨI TÊN LÊN/XUỐNG TRONG INPUT TYPE=NUMBER */
+.quantity input::-webkit-outer-spin-button,
+.quantity input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.quantity input[type=number] {
+  -moz-appearance: textfield; /* cho Firefox */
+}
